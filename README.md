@@ -52,6 +52,7 @@ boss_raid_3d_261224/
 │       ├── assets.mjs            Poly Haven 받기, 모델·재질 줄이기
 │       ├── shot.mjs              패턴 화면 찍기
 │       ├── flow.mjs              제목부터 승리·패배까지 자동으로 눌러 보기
+│       ├── multi.mjs             창 둘로 같이 하기 확인
 │       ├── sheet.mjs             그림 여러 장을 한 장으로
 │       └── font_subset.py        쓰는 글자만 담은 글꼴
 ├── data/                         받은 원본·찍은 화면 (git 제외)
