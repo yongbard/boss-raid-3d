@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs><filter id="b" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+  <circle cx="64" cy="64" r="26" fill="#fff" fill-opacity="0.5" filter="url(#b)"/>
+  <polygon points="64.0,4.0 73.9,54.1 124.0,64.0 73.9,73.9 64.0,124.0 54.1,73.9 4.0,64.0 54.1,54.1" fill="#fff"/>
+</svg>

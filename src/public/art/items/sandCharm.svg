@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#3a2c1e"/><stop offset="1" stop-color="#120c08"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e0b060" stop-opacity="0.5"/><stop offset="1" stop-color="#e0b060" stop-opacity="0"/></radialGradient>
+    <radialGradient id="stone" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#f6dc9c"/><stop offset="1" stop-color="#a8743a"/></radialGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#bg)" stroke="#e8f0e0" stroke-width="3.5"/>
+  <circle cx="48" cy="48" r="41.5" fill="none" stroke="#e8f0e0" stroke-width="1" stroke-opacity="0.35"/>
+  <circle cx="48" cy="50" r="36" fill="url(#glow)"/>
+  <path d="M28 16 Q48 44 68 16" fill="none" stroke="#8a6a3a" stroke-width="2.2"/>
+  <circle cx="48" cy="58" r="19" fill="url(#stone)" stroke="#5a3a18" stroke-width="2"/>
+  <circle cx="48" cy="58" r="14" fill="none" stroke="#7a5a2a" stroke-opacity="0.6" stroke-width="1.2"/>
+  <path d="M43 52 L37 47 M43 58 L36 58 M43 64 L37 69 M53 52 L59 47 M53 58 L60 58 M53 64 L59 69" stroke="#1a6a70" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="48" cy="60" rx="6" ry="8" fill="#3ab0b0" stroke="#145a5a" stroke-width="1.2"/>
+  <path d="M48 52 V68" stroke="#145a5a" stroke-width="1"/>
+  <circle cx="48" cy="50" r="3" fill="#2a8a8a"/>
+  <ellipse cx="41" cy="50" rx="3" ry="5" fill="#ffffff" opacity="0.3" transform="rotate(30 41 50)"/>
+</svg>

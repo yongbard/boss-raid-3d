@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 64" width="512" height="64">
+  <defs><filter id="b" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+  <path d="M0 32 L32 26 L64 36 L96 46 L128 24 L160 33 L192 43 L224 21 L256 31 L288 40 L320 18 L352 28 L384 38 L416 47 L448 25 L480 35 L512 45" fill="none" stroke="#fff" stroke-width="16" stroke-opacity="0.5" filter="url(#b)"/>
+  <path d="M0 32 L32 26 L64 36 L96 46 L128 24 L160 33 L192 43 L224 21 L256 31 L288 40 L320 18 L352 28 L384 38 L416 47 L448 25 L480 35 L512 45" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M140 30 L170 12 L200 18 L230 4 M330 34 L360 52 L392 50 L420 62" fill="none" stroke="#fff" stroke-width="2.5" stroke-opacity="0.85"/>
+</svg>

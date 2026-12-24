@@ -1,0 +1,10 @@
+html, body { margin: 0; height: 100%; background: #0d1a12; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+/* 폰 브라우저는 주소창·아래 막대가 100% 높이를 가려서, 보이는 높이(dvh)에 맞춘다 */
+#game { position: relative; width: 100%; height: 100%; height: 100dvh; }
+#view, #shade { position: fixed; inset: 0; width: 100%; height: 100%; }
+#shade { background: radial-gradient(ellipse at 50% 52%, transparent 52%, rgba(0, 0, 0, .55) 118%); }
+#rotate { z-index: 1; display: none; position: fixed; inset: 0; align-items: center; justify-content: center; color: #e8f0e0; font: 600 20px sans-serif; background: #0d1a12; }
+/* 세로로 길쭉한 화면만 막는다. 갤럭시 폴드 펼친 화면(가로:세로 약 0.8)은 세로여도 그대로 */
+@media (max-aspect-ratio: 3/4) { #rotate { display: flex; } }
+/* 게임 글꼴: 쓰는 글자만 담은 명조 (src/tools/font_subset.py 가 만듦, SIL Open Font License: fonts/OFL.txt) */
+@font-face { font-family: 'Gowun Batang'; font-weight: 700; font-display: block; src: url(/fonts/gowun-batang-700.woff) format('woff'); }

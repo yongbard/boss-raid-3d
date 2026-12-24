@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs><filter id="b" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+  <circle cx="128" cy="128" r="40" fill="#fff" fill-opacity="0.18" filter="url(#b)"/>
+  <path d="M128.0 128.0 L150.0 128.0 L176.9 130.4 L208.6 136.1 L232.8 143.8 M128.0 128.0 L149.3 147.7 L163.6 164.5 L179.6 186.5 L196.5 214.0 M128.0 128.0 L129.8 151.9 L129.3 181.0 L126.1 203.0 L120.3 229.7 M128.0 128.0 L108.7 152.2 L91.6 169.2 L69.3 188.1 L50.2 200.0 M128.0 128.0 L102.3 131.9 L71.3 133.6 L47.1 132.0 L18.0 127.9 M128.0 128.0 L100.7 109.4 L81.0 92.3 L59.1 70.1 L44.5 50.4 M128.0 128.0 L121.8 100.7 L117.5 67.9 L117.3 41.7 L69.0 25.8 M128.0 128.0 L139.5 108.1 L155.7 85.2 L142.6 45.3 L152.5 20.8 M128.0 128.0 L156.7 119.2 L168.6 93.9 L192.6 79.1 L222.2 63.8 " fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
